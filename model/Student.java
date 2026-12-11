@@ -5,7 +5,7 @@ import java.util.List;
  
 public abstract class Student {
     private final int id;
-    private final String name
+    private final String name;
     private final ArrayList<Enrollment> enrollments = new ArrayList<>();
  
     protected Student(int id, String name) {

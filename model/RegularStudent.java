@@ -4,7 +4,7 @@ public class RegularStudent extends Student {
     public static final int MAX_SUBJECTS = 3;
  
     public RegularStudent(int id, String name) {
-        super(id, name)
+        super(id, name);
     }
  
     public RegularStudent(int id) {
