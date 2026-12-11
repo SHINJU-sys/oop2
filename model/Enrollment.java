@@ -1,9 +1,10 @@
 package model;
- 
+
+
 public class Enrollment {
     private final int studentId;
     private final int subject;
-    private final int section;
+    private final int section
     private volatile EnrollmentStatus status;
  
     public Enrollment(int studentId, int subject, int section) {
